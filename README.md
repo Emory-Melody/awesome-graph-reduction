@@ -223,6 +223,7 @@ If you find this repo helpful, we would appreciate it if you could cite our surv
 - [NeurIPS 2025] Structure-Aware Spectral Sparsification via Uniform Edge Sampling. [[paper]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/45fb0a1934329ade4316f74bac75860f-Abstract-Conference.html)
 - [AISTATS 2025] Empirical Error Estimates for Graph Sparsification. [[paper]](https://proceedings.mlr.press/v258/wang25a.html) [[code]](https://github.com/sy-wwww/Error-Estimates-Graph-Sparsification)
 - [Information Sciences 2024] Generic network sparsification via degree- and subgraph-based edge sampling. [[pdf]](https://www.sciencedirect.com/science/article/pii/S0020025524010107)
+- [ICLR 2023] Subsampling in Large Graphs Using Ricci Curvature. [[pdf]](https://openreview.net/pdf?id=w9WUQkBvpI) [[code]](https://github.com/SavannahWu99/Graph-Subsampling)
 - [STOC 2019] A General Framework for Graph Sparsification. [[pdf]](https://arxiv.org/pdf/1004.4080.pdf)
 - [NeurIPS 2019] (Privacy) On Differentially Private Graph Sparsification and Applications. [[pdf]](https://papers.nips.cc/paper_files/paper/2019/file/e44e875c12109e4fa3716c05008048b2-Paper.pdf)
 - [AISTATS 2016] Graph Sparsification Approaches for Laplacian Smoothing. [[pdf]](https://www.stat.berkeley.edu/~ryantibs/papers/lapsparse.pdf)
